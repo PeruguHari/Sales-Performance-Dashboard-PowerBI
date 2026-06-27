@@ -106,6 +106,3 @@ Evaluates delivery performance by analyzing average delivery time, delayed order
 
 Perugu Hari
 =======
-# Sales-Performance-Dashboard-PowerBI
-Interactive Power BI dashboard for sales performance analysis.
->>>>>>> 2e13ea1762b470fb0d6f6641cf26c3010d665de6
